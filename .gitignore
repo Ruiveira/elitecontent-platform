@@ -1,0 +1,9 @@
+# Secrets and environment configurations — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+node_modules/
+.DS_Store
